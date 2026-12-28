@@ -1,0 +1,8 @@
+tree-sitter-gpr
+
+This product includes grammar rules adapted from the GPR Language Kit Parser in
+AdaCore/gpr (https://github.com/AdaCore/gpr), Copyright AdaCore, licensed under
+the Apache License, Version 2.0 with LLVM Exceptions; see LICENSE-Apache-2.0.
+
+Modifications after upstream commit cea857d3c18d1385d1f5b66cd09ea1e44173945c:
+repository layout and metadata; grammar.js reformatted with no rule changes.
